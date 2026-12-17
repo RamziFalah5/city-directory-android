@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">City Directory</string>
+    <string name="subtitle">Find people by name or city</string>
+    <string name="search_hint">Search directory</string>
+    <string name="loading">Loading directory…</string>
+    <string name="network_error">Couldn’t load the directory. Check your connection and try again.</string>
+    <string name="invalid_response">The directory response didn’t contain recognizable records.</string>
+    <string name="empty_directory">The directory is empty.</string>
+    <string name="empty_search">No people match your search.</string>
+    <string name="retry">Try again</string>
+    <string name="back">Back to directory</string>
+    <string name="contact">Contact</string>
+    <string name="location">Address</string>
+    <string name="work">Company</string>
+    <string name="handle">\@%1$s</string>
+    <string name="unavailable">Unavailable</string>
+    <plurals name="people_count">
+        <item quantity="one">%d person</item>
+        <item quantity="other">%d people</item>
+    </plurals>
+</resources>
